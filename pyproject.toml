@@ -1,0 +1,6 @@
+[project]
+name = "renamebatch-cli"
+version = "0.1.0"
+description = "Preview and apply numbered batch file renames with a SQLite journal."
+authors = [{ name = "kyrok1" }]
+requires-python = ">=3.11"
